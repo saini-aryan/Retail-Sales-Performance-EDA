@@ -1,0 +1,301 @@
+Order_ID,Order_Date,Customer_ID,Gender,Age,City,State,Product_Category,Product_Name,Quantity,Price,Discount,Sales,Profit,Payment_Mode,Customer_Segment
+ORD0001,2024-12-12,CUST1095,Male,55,Delhi,Delhi,Electronics,Laptop,2,583,5,1107.7,122.62,Card,Regular
+ORD0002,2024-04-11,CUST1092,Female,32,Jaipur,Rajasthan,Electronics,Laptop,2,467,20,747.2,158.74,Card,New
+ORD0003,2024-06-21,CUST1014,Male,42,Mumbai,Maharashtra,Grocery,Rice,4,346,10,1245.6,175.79,Cash,Premium
+ORD0004,2024-02-10,CUST1071,Female,58,Lucknow,Uttar Pradesh,Grocery,Bread,4,108,20,345.6,37.14,UPI,Premium
+ORD0005,2024-02-21,CUST1049,Female,47,Mumbai,Maharashtra,Clothing,T-Shirt,2,113,10,203.4,60.36,UPI,Premium
+ORD0006,2024-11-27,CUST1010,Male,52,Hyderabad,Telangana,Clothing,Jacket,2,747,25,1120.5,155.45,UPI,Regular
+ORD0007,2024-12-16,CUST1042,Male,32,Mumbai,Maharashtra,Clothing,Shoes,3,797,25,1793.25,414.95,Cash,Premium
+ORD0008,2024-04-18,CUST1084,Female,43,Bengaluru,Karnataka,Furniture,Sofa,2,155,20,248.0,67.65,UPI,Premium
+ORD0009,2024-10-26,CUST1055,Female,41,Bengaluru,Karnataka,Clothing,Jacket,2,305,25,457.5,93.1,Cash,Regular
+ORD0010,2024-08-04,CUST1077,Male,42,Hyderabad,Telangana,Furniture,Chair,1,116,5,110.2,24.03,Card,New
+ORD0011,2024-10-01,CUST1097,Female,59,Hyderabad,Telangana,Furniture,Sofa,1,1153,25,864.75,206.29,Card,Regular
+ORD0012,2024-05-14,CUST1065,Male,50,Hyderabad,Telangana,Grocery,Snacks,4,343,0,1372.0,397.66,Cash,New
+ORD0013,2024-01-01,CUST1077,Female,49,Jaipur,Rajasthan,Grocery,Milk,3,333,5,949.05,188.54,Cash,Regular
+ORD0014,2024-02-13,CUST1094,Female,22,Delhi,Delhi,Grocery,Bread,1,510,5,484.5,132.35,UPI,Regular
+ORD0015,2024-08-04,CUST1028,Male,37,Jaipur,Rajasthan,Clothing,Shoes,2,1145,10,2061.0,404.14,Card,New
+ORD0016,2024-06-22,CUST1003,Male,55,Delhi,Delhi,Grocery,Snacks,4,1079,0,4316.0,580.67,Cash,Regular
+ORD0017,2024-09-20,CUST1031,Female,60,Delhi,Delhi,Electronics,Laptop,1,488,0,488.0,131.33,Card,Regular
+ORD0018,2024-12-03,CUST1056,Female,45,Delhi,Delhi,Clothing,Shoes,4,517,15,1757.8,214.26,Card,Premium
+ORD0019,2024-05-07,CUST1025,Male,52,Delhi,Delhi,Electronics,Laptop,4,144,25,432.0,66.81,Card,Regular
+ORD0020,2024-08-14,CUST1071,Male,21,Delhi,Delhi,Furniture,Table,4,590,5,2242.0,610.69,UPI,New
+ORD0021,2024-07-24,CUST1008,Male,42,Mumbai,Maharashtra,Electronics,Laptop,2,504,15,856.8,160.09,Cash,Premium
+ORD0022,2024-12-04,CUST1092,Female,27,Jaipur,Rajasthan,Grocery,Snacks,4,604,25,1812.0,526.59,Cash,Premium
+ORD0023,2024-01-26,CUST1075,Female,50,Delhi,Delhi,Clothing,T-Shirt,5,1206,0,6030.0,1474.66,UPI,Regular
+ORD0024,2024-07-25,CUST1016,Male,55,Mumbai,Maharashtra,Electronics,Laptop,1,400,20,320.0,30.38,UPI,Regular
+ORD0025,2024-04-14,CUST1086,Female,33,Bengaluru,Karnataka,Electronics,Smartwatch,5,1366,20,5464.0,1065.55,Card,Premium
+ORD0026,2024-10-15,CUST1013,Male,52,Jaipur,Rajasthan,Clothing,Jacket,3,956,0,2868.0,235.32,Cash,New
+ORD0027,2024-08-12,CUST1070,Female,57,Mumbai,Maharashtra,Grocery,Milk,1,734,5,697.3,112.47,UPI,New
+ORD0028,2024-10-10,CUST1020,Female,36,Delhi,Delhi,Electronics,Headphones,1,1378,5,1309.1,180.89,UPI,Regular
+ORD0029,2024-02-17,CUST1082,Female,35,Delhi,Delhi,Grocery,Milk,3,1427,20,3424.8,642.07,Cash,Regular
+ORD0030,2024-12-27,CUST1055,Male,25,Jaipur,Rajasthan,Grocery,Milk,3,1324,5,3773.4,917.2,Cash,New
+ORD0031,2024-01-22,CUST1040,Female,20,Mumbai,Maharashtra,Clothing,T-Shirt,5,776,20,3104.0,349.45,Card,Regular
+ORD0032,2024-03-20,CUST1031,Male,29,Hyderabad,Telangana,Clothing,T-Shirt,5,744,15,3162.0,930.4,Card,Regular
+ORD0033,2024-02-25,CUST1049,Male,48,Hyderabad,Telangana,Clothing,Jacket,2,863,10,1553.4,178.68,Cash,Regular
+ORD0034,2024-07-23,CUST1043,Female,22,Mumbai,Maharashtra,Furniture,Sofa,2,645,5,1225.5,104.42,Card,Premium
+ORD0035,2024-01-20,CUST1014,Female,40,Bengaluru,Karnataka,Furniture,Sofa,1,76,10,68.4,8.16,UPI,Premium
+ORD0036,2024-08-11,CUST1001,Male,41,Hyderabad,Telangana,Furniture,Chair,5,808,5,3838.0,522.12,Card,Regular
+ORD0037,2024-06-07,CUST1086,Female,38,Jaipur,Rajasthan,Grocery,Bread,1,1378,25,1033.5,287.32,Card,New
+ORD0038,2024-03-30,CUST1079,Female,43,Hyderabad,Telangana,Grocery,Milk,4,412,25,1236.0,354.58,UPI,Regular
+ORD0039,2024-08-26,CUST1057,Female,31,Bengaluru,Karnataka,Grocery,Bread,4,450,20,1440.0,307.39,UPI,Premium
+ORD0040,2024-02-17,CUST1097,Male,37,Bengaluru,Karnataka,Clothing,T-Shirt,5,601,25,2253.75,494.13,Cash,Regular
+ORD0041,2024-08-21,CUST1054,Male,42,Delhi,Delhi,Clothing,T-Shirt,2,114,15,193.8,41.57,Card,Premium
+ORD0042,2024-03-31,CUST1090,Female,21,Mumbai,Maharashtra,Clothing,Jeans,1,1363,0,1363.0,342.46,UPI,Regular
+ORD0043,2024-10-31,CUST1041,Female,57,Jaipur,Rajasthan,Electronics,Smartwatch,4,293,25,879.0,173.03,UPI,New
+ORD0044,2024-11-22,CUST1036,Female,58,Mumbai,Maharashtra,Furniture,Cabinet,4,345,15,1173.0,160.73,Cash,Premium
+ORD0045,2024-10-03,CUST1011,Male,27,Bengaluru,Karnataka,Furniture,Chair,3,1481,5,4220.85,589.98,Cash,Premium
+ORD0046,2024-07-31,CUST1008,Male,44,Lucknow,Uttar Pradesh,Clothing,Jeans,4,151,15,513.4,78.44,Card,New
+ORD0047,2024-08-02,CUST1069,Male,49,Lucknow,Uttar Pradesh,Electronics,Smartwatch,1,996,10,896.4,130.6,Cash,Premium
+ORD0048,2024-03-25,CUST1060,Male,57,Lucknow,Uttar Pradesh,Furniture,Cabinet,4,79,10,284.4,64.6,UPI,Regular
+ORD0049,2024-01-26,CUST1034,Female,38,Mumbai,Maharashtra,Furniture,Chair,4,191,5,725.8,196.48,Cash,Premium
+ORD0050,2024-08-28,CUST1003,Male,40,Delhi,Delhi,Grocery,Bread,3,796,15,2029.8,275.04,Cash,New
+ORD0051,2024-03-19,CUST1031,Male,48,Jaipur,Rajasthan,Electronics,Laptop,2,83,5,157.7,41.73,UPI,Regular
+ORD0052,2024-02-28,CUST1100,Male,37,Jaipur,Rajasthan,Clothing,Shoes,3,1452,10,3920.4,458.35,Cash,New
+ORD0053,2024-02-08,CUST1076,Male,24,Mumbai,Maharashtra,Electronics,Headphones,4,1199,15,4076.6,1170.49,UPI,Premium
+ORD0054,2024-09-16,CUST1083,Female,18,Delhi,Delhi,Electronics,Laptop,5,731,15,3106.75,700.68,Card,Premium
+ORD0055,2024-09-24,CUST1084,Female,57,Mumbai,Maharashtra,Electronics,Smartwatch,4,761,25,2283.0,259.48,UPI,Premium
+ORD0056,2024-05-22,CUST1058,Male,47,Delhi,Delhi,Furniture,Cabinet,3,1233,10,3329.1,890.12,UPI,New
+ORD0057,2024-06-30,CUST1034,Female,35,Mumbai,Maharashtra,Furniture,Sofa,4,78,10,280.8,33.7,UPI,New
+ORD0058,2024-09-07,CUST1072,Male,48,Lucknow,Uttar Pradesh,Grocery,Rice,2,1078,0,2156.0,286.96,UPI,New
+ORD0059,2024-05-04,CUST1040,Female,48,Hyderabad,Telangana,Furniture,Cabinet,1,55,10,49.5,6.37,UPI,New
+ORD0060,2024-06-05,CUST1033,Male,25,Bengaluru,Karnataka,Grocery,Snacks,3,1147,10,3096.9,726.62,UPI,Regular
+ORD0061,2024-05-21,CUST1093,Female,24,Lucknow,Uttar Pradesh,Grocery,Rice,2,1117,5,2122.3,270.82,Cash,Premium
+ORD0062,2024-05-20,CUST1006,Male,53,Mumbai,Maharashtra,Clothing,Jacket,3,387,0,1161.0,273.72,Card,New
+ORD0063,2024-08-13,CUST1044,Male,21,Lucknow,Uttar Pradesh,Clothing,Shoes,1,230,20,184.0,26.23,Card,Premium
+ORD0064,2024-01-28,CUST1020,Male,54,Hyderabad,Telangana,Electronics,Laptop,4,840,0,3360.0,695.33,Card,Regular
+ORD0065,2024-04-25,CUST1100,Female,46,Jaipur,Rajasthan,Clothing,T-Shirt,4,1162,20,3718.4,785.13,Card,Premium
+ORD0066,2024-02-20,CUST1098,Male,58,Hyderabad,Telangana,Furniture,Sofa,5,1184,0,5920.0,1267.58,Cash,Premium
+ORD0067,2024-07-28,CUST1058,Female,36,Delhi,Delhi,Electronics,Smartphone,2,511,20,817.6,78.91,Cash,Regular
+ORD0068,2024-11-16,CUST1076,Male,45,Bengaluru,Karnataka,Grocery,Bread,4,1459,0,5836.0,1349.43,Cash,New
+ORD0069,2024-10-31,CUST1096,Female,46,Bengaluru,Karnataka,Clothing,Jeans,2,564,0,1128.0,105.04,Cash,Premium
+ORD0070,2024-11-02,CUST1006,Female,38,Delhi,Delhi,Grocery,Snacks,5,577,20,2308.0,435.37,UPI,Premium
+ORD0071,2024-05-17,CUST1074,Male,29,Hyderabad,Telangana,Electronics,Laptop,5,488,20,1952.0,564.47,Card,New
+ORD0072,2024-02-16,CUST1061,Female,44,Lucknow,Uttar Pradesh,Furniture,Sofa,5,391,15,1661.75,365.01,Card,Premium
+ORD0073,2024-07-24,CUST1098,Male,47,Hyderabad,Telangana,Electronics,Smartphone,4,695,25,2085.0,394.07,Cash,Premium
+ORD0074,2024-12-02,CUST1070,Female,44,Delhi,Delhi,Grocery,Bread,4,257,20,822.4,215.04,Cash,Regular
+ORD0075,2024-03-08,CUST1037,Female,49,Jaipur,Rajasthan,Grocery,Snacks,4,1300,0,5200.0,648.87,Cash,Regular
+ORD0076,2024-04-25,CUST1015,Female,25,Delhi,Delhi,Clothing,Jeans,5,656,0,3280.0,660.9,UPI,Regular
+ORD0077,2024-05-04,CUST1059,Male,42,Lucknow,Uttar Pradesh,Furniture,Sofa,3,1062,15,2708.1,713.96,Cash,New
+ORD0078,2024-05-16,CUST1001,Female,37,Jaipur,Rajasthan,Clothing,T-Shirt,4,585,10,2106.0,601.34,UPI,New
+ORD0079,2024-10-05,CUST1049,Female,38,Jaipur,Rajasthan,Furniture,Table,5,934,15,3969.5,618.95,Cash,New
+ORD0080,2024-12-27,CUST1049,Female,60,Lucknow,Uttar Pradesh,Clothing,Shoes,4,498,0,1992.0,298.8,UPI,Regular
+ORD0081,2024-08-13,CUST1013,Female,18,Delhi,Delhi,Furniture,Chair,5,278,20,1112.0,170.18,UPI,Regular
+ORD0082,2024-07-22,CUST1084,Male,39,Hyderabad,Telangana,Furniture,Table,4,173,10,622.8,96.21,UPI,New
+ORD0083,2024-04-30,CUST1081,Female,32,Delhi,Delhi,Furniture,Sofa,4,1303,20,4169.6,366.5,UPI,Regular
+ORD0084,2024-01-15,CUST1006,Female,21,Bengaluru,Karnataka,Furniture,Chair,1,1317,15,1119.45,130.53,Card,Premium
+ORD0085,2024-04-02,CUST1022,Male,23,Hyderabad,Telangana,Grocery,Snacks,2,318,20,508.8,86.83,UPI,Premium
+ORD0086,2024-08-23,CUST1033,Male,47,Bengaluru,Karnataka,Clothing,Shoes,2,1214,5,2306.6,418.54,Card,New
+ORD0087,2024-12-19,CUST1033,Female,37,Lucknow,Uttar Pradesh,Clothing,T-Shirt,3,924,20,2217.6,323.36,Cash,Premium
+ORD0088,2024-12-24,CUST1038,Male,60,Bengaluru,Karnataka,Furniture,Chair,4,505,20,1616.0,256.9,Card,Premium
+ORD0089,2024-11-06,CUST1046,Male,58,Mumbai,Maharashtra,Electronics,Laptop,4,1261,10,4539.6,1137.91,Cash,New
+ORD0090,2024-08-13,CUST1005,Female,26,Bengaluru,Karnataka,Grocery,Milk,1,1306,25,979.5,217.64,Cash,Premium
+ORD0091,2024-09-28,CUST1065,Female,28,Bengaluru,Karnataka,Grocery,Snacks,2,379,5,720.1,182.21,Card,Premium
+ORD0092,2024-12-12,CUST1093,Female,53,Mumbai,Maharashtra,Grocery,Bread,4,255,0,1020.0,113.19,Card,Regular
+ORD0093,2024-12-10,CUST1034,Female,58,Hyderabad,Telangana,Furniture,Chair,5,561,0,2805.0,505.05,Card,Regular
+ORD0094,2024-04-23,CUST1083,Male,58,Jaipur,Rajasthan,Clothing,Shoes,5,71,20,284.0,43.21,Card,New
+ORD0095,2024-09-09,CUST1015,Male,33,Bengaluru,Karnataka,Grocery,Snacks,2,258,0,516.0,148.7,UPI,Regular
+ORD0096,2024-03-20,CUST1054,Male,49,Hyderabad,Telangana,Furniture,Cabinet,5,779,15,3310.75,692.66,UPI,Premium
+ORD0097,2024-07-04,CUST1013,Female,52,Mumbai,Maharashtra,Grocery,Rice,3,1433,5,4084.05,725.1,UPI,Premium
+ORD0098,2024-02-16,CUST1085,Male,59,Lucknow,Uttar Pradesh,Electronics,Smartwatch,2,585,0,1170.0,337.88,UPI,New
+ORD0099,2024-02-05,CUST1098,Male,55,Mumbai,Maharashtra,Electronics,Laptop,2,703,5,1335.7,338.11,Cash,Regular
+ORD0100,2024-03-07,CUST1070,Female,29,Mumbai,Maharashtra,Grocery,Milk,1,1240,10,1116.0,300.04,Cash,New
+ORD0101,2024-03-30,CUST1034,Male,26,Delhi,Delhi,Electronics,Smartphone,3,50,5,142.5,29.86,UPI,Premium
+ORD0102,2024-08-19,CUST1065,Male,57,Delhi,Delhi,Electronics,Laptop,4,995,10,3582.0,691.01,Cash,New
+ORD0103,2024-08-06,CUST1088,Male,49,Lucknow,Uttar Pradesh,Grocery,Snacks,1,1337,0,1337.0,400.68,UPI,Premium
+ORD0104,2024-11-15,CUST1082,Female,42,Bengaluru,Karnataka,Electronics,Laptop,5,679,5,3225.25,304.63,UPI,New
+ORD0105,2024-02-28,CUST1084,Male,45,Hyderabad,Telangana,Grocery,Snacks,5,1055,15,4483.75,456.53,Card,Regular
+ORD0106,2024-08-06,CUST1041,Female,41,Bengaluru,Karnataka,Furniture,Sofa,4,948,15,3223.2,775.23,Cash,New
+ORD0107,2024-07-09,CUST1017,Male,55,Hyderabad,Telangana,Furniture,Chair,1,206,0,206.0,36.05,UPI,New
+ORD0108,2024-01-27,CUST1037,Female,40,Lucknow,Uttar Pradesh,Grocery,Rice,3,861,25,1937.25,556.08,Cash,New
+ORD0109,2024-10-11,CUST1048,Male,35,Bengaluru,Karnataka,Clothing,Jeans,4,1364,5,5183.2,1380.81,UPI,Regular
+ORD0110,2024-06-07,CUST1044,Female,18,Hyderabad,Telangana,Furniture,Chair,3,1267,0,3801.0,454.95,Cash,Regular
+ORD0111,2024-07-11,CUST1054,Female,39,Mumbai,Maharashtra,Furniture,Chair,1,310,0,310.0,75.68,Cash,Premium
+ORD0112,2024-03-21,CUST1097,Male,23,Mumbai,Maharashtra,Grocery,Bread,5,1182,0,5910.0,1621.32,Card,Premium
+ORD0113,2024-02-28,CUST1045,Female,25,Jaipur,Rajasthan,Furniture,Cabinet,4,1263,15,4294.2,601.6,Card,New
+ORD0114,2024-01-04,CUST1027,Female,31,Delhi,Delhi,Furniture,Sofa,2,113,15,192.1,56.97,Cash,Premium
+ORD0115,2024-03-07,CUST1049,Male,50,Mumbai,Maharashtra,Grocery,Bread,1,265,15,225.25,55.04,UPI,New
+ORD0116,2024-06-09,CUST1074,Female,54,Delhi,Delhi,Grocery,Rice,1,833,15,708.05,59.56,Card,New
+ORD0117,2024-11-12,CUST1059,Female,23,Mumbai,Maharashtra,Furniture,Sofa,4,255,0,1020.0,298.42,Card,Regular
+ORD0118,2024-06-22,CUST1029,Female,28,Bengaluru,Karnataka,Clothing,Shoes,4,1226,20,3923.2,381.74,Cash,New
+ORD0119,2024-03-16,CUST1031,Male,27,Hyderabad,Telangana,Electronics,Smartphone,3,735,25,1653.75,480.93,Card,Regular
+ORD0120,2024-09-09,CUST1060,Female,54,Hyderabad,Telangana,Clothing,Jeans,1,1362,5,1293.9,374.3,UPI,New
+ORD0121,2024-06-04,CUST1036,Male,40,Hyderabad,Telangana,Grocery,Bread,4,329,0,1316.0,241.04,UPI,Regular
+ORD0122,2024-02-09,CUST1083,Male,57,Bengaluru,Karnataka,Grocery,Snacks,1,945,0,945.0,152.26,UPI,New
+ORD0123,2024-10-19,CUST1084,Male,38,Lucknow,Uttar Pradesh,Furniture,Cabinet,5,1208,25,4530.0,1255.23,UPI,Premium
+ORD0124,2024-09-15,CUST1083,Male,20,Delhi,Delhi,Clothing,T-Shirt,1,942,10,847.8,251.05,Cash,New
+ORD0125,2024-05-24,CUST1050,Female,39,Bengaluru,Karnataka,Furniture,Cabinet,5,1093,20,4372.0,502.45,UPI,New
+ORD0126,2024-05-25,CUST1033,Male,39,Lucknow,Uttar Pradesh,Electronics,Headphones,3,154,0,462.0,93.67,Cash,New
+ORD0127,2024-06-07,CUST1072,Female,59,Delhi,Delhi,Clothing,Jacket,4,655,5,2489.0,524.95,Card,Regular
+ORD0128,2024-04-19,CUST1044,Female,30,Mumbai,Maharashtra,Electronics,Smartwatch,3,1061,0,3183.0,508.55,Cash,Regular
+ORD0129,2024-09-26,CUST1005,Female,57,Hyderabad,Telangana,Clothing,T-Shirt,1,625,20,500.0,124.8,Cash,New
+ORD0130,2024-08-12,CUST1006,Female,41,Mumbai,Maharashtra,Furniture,Table,2,352,25,528.0,131.81,UPI,New
+ORD0131,2024-09-30,CUST1031,Female,48,Mumbai,Maharashtra,Clothing,Shoes,3,1270,25,2857.5,721.34,Cash,Premium
+ORD0132,2024-04-12,CUST1078,Male,34,Mumbai,Maharashtra,Furniture,Cabinet,4,597,20,1910.4,374.52,Cash,New
+ORD0133,2024-05-25,CUST1011,Male,35,Delhi,Delhi,Furniture,Sofa,1,1155,25,866.25,230.51,Card,New
+ORD0134,2024-07-31,CUST1007,Female,50,Delhi,Delhi,Clothing,Shoes,2,207,15,351.9,96.64,Card,Regular
+ORD0135,2024-11-28,CUST1043,Male,26,Delhi,Delhi,Furniture,Chair,2,787,0,1574.0,236.27,Cash,Premium
+ORD0136,2024-01-10,CUST1033,Male,27,Delhi,Delhi,Furniture,Table,4,1464,15,4977.6,1072.06,UPI,New
+ORD0137,2024-08-02,CUST1082,Female,22,Mumbai,Maharashtra,Furniture,Chair,2,610,10,1098.0,117.27,Cash,Premium
+ORD0138,2024-06-29,CUST1031,Female,29,Jaipur,Rajasthan,Electronics,Smartphone,2,1491,10,2683.8,468.14,UPI,New
+ORD0139,2024-10-10,CUST1003,Female,48,Jaipur,Rajasthan,Electronics,Headphones,5,158,20,632.0,121.1,Cash,New
+ORD0140,2024-05-03,CUST1094,Male,55,Bengaluru,Karnataka,Furniture,Sofa,1,539,10,485.1,122.96,UPI,Premium
+ORD0141,2024-12-16,CUST1060,Female,58,Mumbai,Maharashtra,Clothing,T-Shirt,5,741,10,3334.5,863.54,Cash,Regular
+ORD0142,2024-01-22,CUST1041,Female,50,Mumbai,Maharashtra,Electronics,Smartwatch,3,95,5,270.75,24.27,Card,New
+ORD0143,2024-12-01,CUST1043,Female,25,Delhi,Delhi,Furniture,Sofa,2,94,10,169.2,26.82,Card,Premium
+ORD0144,2024-07-07,CUST1067,Female,23,Lucknow,Uttar Pradesh,Furniture,Cabinet,3,811,5,2311.35,437.23,UPI,Premium
+ORD0145,2024-02-10,CUST1042,Female,37,Delhi,Delhi,Electronics,Smartwatch,2,1253,20,2004.8,289.95,Card,New
+ORD0146,2024-06-29,CUST1079,Female,35,Hyderabad,Telangana,Furniture,Table,4,1432,10,5155.2,919.53,UPI,Regular
+ORD0147,2024-03-14,CUST1078,Female,20,Delhi,Delhi,Electronics,Smartwatch,5,764,25,2865.0,657.43,Cash,Regular
+ORD0148,2024-12-13,CUST1058,Female,41,Mumbai,Maharashtra,Clothing,Jacket,4,761,20,2435.2,212.17,Card,Regular
+ORD0149,2024-01-14,CUST1095,Male,49,Delhi,Delhi,Clothing,Jacket,3,835,25,1878.75,265.49,UPI,Premium
+ORD0150,2024-12-21,CUST1063,Male,25,Bengaluru,Karnataka,Electronics,Headphones,4,553,5,2101.4,628.74,Cash,Regular
+ORD0151,2024-12-07,CUST1045,Male,53,Bengaluru,Karnataka,Furniture,Table,4,1480,0,5920.0,1529.21,UPI,Premium
+ORD0152,2024-04-12,CUST1018,Male,49,Delhi,Delhi,Grocery,Milk,2,1477,10,2658.6,510.26,Cash,Premium
+ORD0153,2024-06-07,CUST1051,Female,51,Delhi,Delhi,Grocery,Snacks,2,1149,20,1838.4,504.7,Card,Premium
+ORD0154,2024-06-25,CUST1017,Male,26,Jaipur,Rajasthan,Electronics,Smartphone,1,669,15,568.65,103.77,Card,New
+ORD0155,2024-12-29,CUST1029,Female,51,Bengaluru,Karnataka,Electronics,Laptop,2,1081,10,1945.8,226.15,Card,Regular
+ORD0156,2024-11-10,CUST1069,Male,50,Bengaluru,Karnataka,Grocery,Milk,5,1320,10,5940.0,638.77,UPI,Regular
+ORD0157,2024-10-15,CUST1006,Male,23,Bengaluru,Karnataka,Clothing,Jeans,5,1369,25,5133.75,1429.44,Cash,New
+ORD0158,2024-11-17,CUST1070,Female,59,Lucknow,Uttar Pradesh,Grocery,Milk,4,1191,20,3811.2,840.67,Card,Premium
+ORD0159,2024-08-13,CUST1054,Female,47,Mumbai,Maharashtra,Clothing,Shoes,4,629,0,2516.0,582.44,Cash,Premium
+ORD0160,2024-07-23,CUST1017,Female,50,Bengaluru,Karnataka,Clothing,Jacket,3,1491,25,3354.75,997.59,UPI,Regular
+ORD0161,2024-02-19,CUST1007,Female,42,Mumbai,Maharashtra,Grocery,Milk,1,975,10,877.5,156.99,UPI,Premium
+ORD0162,2024-09-12,CUST1066,Female,49,Mumbai,Maharashtra,Clothing,Jeans,5,690,25,2587.5,385.01,Card,Premium
+ORD0163,2024-10-25,CUST1046,Male,21,Mumbai,Maharashtra,Electronics,Laptop,5,825,15,3506.25,1026.18,Card,Premium
+ORD0164,2024-07-06,CUST1098,Female,41,Bengaluru,Karnataka,Furniture,Sofa,1,1119,0,1119.0,195.61,Cash,Premium
+ORD0165,2024-08-18,CUST1098,Female,57,Jaipur,Rajasthan,Electronics,Smartphone,5,762,10,3429.0,329.79,UPI,New
+ORD0166,2024-10-12,CUST1047,Male,30,Bengaluru,Karnataka,Electronics,Smartphone,4,218,10,784.8,200.03,UPI,New
+ORD0167,2024-09-22,CUST1059,Male,56,Lucknow,Uttar Pradesh,Furniture,Chair,1,112,5,106.4,25.22,UPI,Regular
+ORD0168,2024-10-30,CUST1044,Female,54,Bengaluru,Karnataka,Grocery,Bread,4,352,20,1126.4,273.32,Card,Premium
+ORD0169,2024-12-18,CUST1081,Male,56,Hyderabad,Telangana,Electronics,Headphones,1,698,15,593.3,123.65,Card,Premium
+ORD0170,2024-11-13,CUST1100,Female,27,Hyderabad,Telangana,Clothing,T-Shirt,4,1215,5,4617.0,901.84,UPI,Regular
+ORD0171,2024-07-30,CUST1089,Male,44,Mumbai,Maharashtra,Electronics,Laptop,1,410,15,348.5,51.93,UPI,New
+ORD0172,2024-12-05,CUST1062,Female,38,Bengaluru,Karnataka,Furniture,Chair,2,1465,20,2344.0,294.44,Cash,Premium
+ORD0173,2024-05-22,CUST1072,Female,32,Mumbai,Maharashtra,Grocery,Bread,3,1404,20,3369.6,628.5,Card,Premium
+ORD0174,2024-05-20,CUST1037,Male,54,Hyderabad,Telangana,Clothing,Shoes,4,669,10,2408.4,489.65,UPI,New
+ORD0175,2024-02-10,CUST1045,Female,59,Hyderabad,Telangana,Furniture,Cabinet,2,726,10,1306.8,116.64,Card,New
+ORD0176,2024-05-19,CUST1018,Male,57,Hyderabad,Telangana,Furniture,Table,5,433,10,1948.5,555.84,UPI,New
+ORD0177,2024-02-21,CUST1053,Female,48,Delhi,Delhi,Clothing,Jeans,5,123,5,584.25,128.74,Cash,New
+ORD0178,2024-09-01,CUST1084,Male,36,Lucknow,Uttar Pradesh,Clothing,T-Shirt,2,1147,15,1949.9,436.07,Card,Premium
+ORD0179,2024-01-20,CUST1023,Female,29,Hyderabad,Telangana,Electronics,Laptop,5,1355,5,6436.25,1272.66,Cash,Premium
+ORD0180,2024-02-24,CUST1043,Female,47,Jaipur,Rajasthan,Furniture,Table,1,612,0,612.0,89.14,UPI,New
+ORD0181,2024-06-18,CUST1021,Female,59,Delhi,Delhi,Furniture,Table,4,1052,10,3787.2,463.62,Card,New
+ORD0182,2024-03-30,CUST1079,Female,45,Mumbai,Maharashtra,Clothing,T-Shirt,3,710,20,1704.0,389.14,UPI,Premium
+ORD0183,2024-06-14,CUST1032,Male,34,Lucknow,Uttar Pradesh,Electronics,Smartwatch,1,1390,5,1320.5,390.83,Card,Regular
+ORD0184,2024-05-13,CUST1084,Female,33,Delhi,Delhi,Furniture,Sofa,3,695,20,1668.0,398.71,Cash,New
+ORD0185,2024-06-08,CUST1089,Male,58,Hyderabad,Telangana,Electronics,Smartwatch,2,648,15,1101.6,254.4,Card,Premium
+ORD0186,2024-07-10,CUST1054,Female,52,Jaipur,Rajasthan,Clothing,Jeans,4,293,5,1113.4,200.52,UPI,Regular
+ORD0187,2024-10-15,CUST1015,Male,53,Delhi,Delhi,Clothing,T-Shirt,4,1096,20,3507.2,823.59,UPI,Regular
+ORD0188,2024-10-25,CUST1063,Male,50,Mumbai,Maharashtra,Clothing,Jeans,5,691,15,2936.75,310.04,Card,Regular
+ORD0189,2024-08-24,CUST1087,Female,19,Jaipur,Rajasthan,Furniture,Table,4,1071,15,3641.4,743.07,Card,Premium
+ORD0190,2024-02-02,CUST1070,Male,22,Hyderabad,Telangana,Electronics,Smartphone,1,1204,0,1204.0,208.55,Card,Regular
+ORD0191,2024-08-03,CUST1048,Female,46,Hyderabad,Telangana,Grocery,Snacks,2,388,25,582.0,171.83,Card,Premium
+ORD0192,2024-07-20,CUST1068,Male,32,Jaipur,Rajasthan,Electronics,Smartphone,3,1358,0,4074.0,485.88,Cash,Regular
+ORD0193,2024-05-06,CUST1059,Female,27,Mumbai,Maharashtra,Grocery,Snacks,5,1399,15,5945.75,1171.46,Card,Regular
+ORD0194,2024-05-03,CUST1027,Male,24,Delhi,Delhi,Electronics,Laptop,4,1372,20,4390.4,1091.15,UPI,Regular
+ORD0195,2024-04-21,CUST1097,Male,26,Jaipur,Rajasthan,Furniture,Chair,1,521,15,442.85,78.19,UPI,Premium
+ORD0196,2024-06-03,CUST1019,Male,44,Mumbai,Maharashtra,Clothing,Jacket,5,1202,25,4507.5,1172.15,Card,Premium
+ORD0197,2024-11-25,CUST1086,Female,51,Bengaluru,Karnataka,Electronics,Smartphone,4,1302,20,4166.4,787.6,Card,New
+ORD0198,2024-08-30,CUST1031,Male,37,Jaipur,Rajasthan,Furniture,Cabinet,3,325,15,828.75,99.83,UPI,Regular
+ORD0199,2024-07-17,CUST1032,Female,31,Mumbai,Maharashtra,Furniture,Chair,4,1171,15,3981.4,806.64,Card,New
+ORD0200,2024-01-27,CUST1035,Female,56,Mumbai,Maharashtra,Electronics,Smartwatch,1,779,20,623.2,149.2,UPI,Regular
+ORD0201,2024-06-04,CUST1002,Male,30,Bengaluru,Karnataka,Electronics,Smartphone,5,1223,5,5809.25,1077.42,UPI,Regular
+ORD0202,2024-10-09,CUST1042,Female,42,Mumbai,Maharashtra,Furniture,Table,5,1444,25,5415.0,676.84,Card,New
+ORD0203,2024-02-20,CUST1093,Female,38,Lucknow,Uttar Pradesh,Grocery,Bread,3,555,20,1332.0,365.26,Cash,Premium
+ORD0204,2024-05-13,CUST1071,Female,36,Delhi,Delhi,Grocery,Snacks,5,113,5,536.75,130.47,Cash,Regular
+ORD0205,2024-12-16,CUST1044,Female,49,Hyderabad,Telangana,Grocery,Milk,5,797,5,3785.75,718.71,UPI,New
+ORD0206,2024-09-07,CUST1024,Male,51,Jaipur,Rajasthan,Furniture,Cabinet,3,364,5,1037.4,114.93,Cash,Regular
+ORD0207,2024-03-18,CUST1002,Male,50,Hyderabad,Telangana,Electronics,Laptop,2,864,25,1296.0,169.67,Card,Premium
+ORD0208,2024-07-29,CUST1002,Male,51,Jaipur,Rajasthan,Electronics,Smartwatch,4,1370,0,5480.0,446.37,UPI,Premium
+ORD0209,2024-09-25,CUST1020,Male,30,Delhi,Delhi,Grocery,Rice,4,1048,5,3982.4,412.35,UPI,New
+ORD0210,2024-08-23,CUST1073,Male,32,Lucknow,Uttar Pradesh,Grocery,Bread,4,567,0,2268.0,367.58,Card,New
+ORD0211,2024-01-29,CUST1082,Male,28,Lucknow,Uttar Pradesh,Electronics,Laptop,4,211,15,717.4,116.92,Cash,Premium
+ORD0212,2024-04-18,CUST1089,Female,35,Mumbai,Maharashtra,Furniture,Sofa,1,1178,20,942.4,265.96,Cash,Regular
+ORD0213,2024-03-14,CUST1097,Female,22,Jaipur,Rajasthan,Grocery,Rice,3,387,0,1161.0,338.46,Card,Regular
+ORD0214,2024-03-12,CUST1089,Male,50,Hyderabad,Telangana,Clothing,Shoes,5,1406,10,6327.0,1040.45,UPI,Premium
+ORD0215,2024-10-31,CUST1051,Female,19,Jaipur,Rajasthan,Electronics,Laptop,2,915,0,1830.0,283.52,UPI,Premium
+ORD0216,2024-04-05,CUST1088,Female,23,Lucknow,Uttar Pradesh,Furniture,Cabinet,3,487,20,1168.8,335.51,UPI,Premium
+ORD0217,2024-03-19,CUST1095,Female,38,Hyderabad,Telangana,Clothing,T-Shirt,3,188,5,535.8,87.66,Card,Regular
+ORD0218,2024-03-08,CUST1012,Male,45,Delhi,Delhi,Electronics,Laptop,4,651,10,2343.6,580.03,Card,New
+ORD0219,2024-11-02,CUST1042,Female,18,Jaipur,Rajasthan,Furniture,Chair,1,73,10,65.7,13.27,Card,Premium
+ORD0220,2024-07-13,CUST1022,Male,35,Hyderabad,Telangana,Furniture,Chair,2,1165,20,1864.0,362.81,Card,Premium
+ORD0221,2024-09-04,CUST1010,Female,34,Bengaluru,Karnataka,Furniture,Table,2,149,15,253.3,35.64,Cash,New
+ORD0222,2024-06-19,CUST1080,Female,39,Lucknow,Uttar Pradesh,Furniture,Table,1,957,5,909.15,133.67,Card,Premium
+ORD0223,2024-09-02,CUST1041,Male,43,Mumbai,Maharashtra,Furniture,Table,3,635,20,1524.0,439.52,Card,Premium
+ORD0224,2024-07-05,CUST1015,Male,55,Lucknow,Uttar Pradesh,Furniture,Table,4,687,10,2473.2,642.11,UPI,Regular
+ORD0225,2024-02-05,CUST1053,Female,26,Hyderabad,Telangana,Electronics,Smartwatch,2,1470,15,2499.0,638.47,UPI,Premium
+ORD0226,2024-02-07,CUST1058,Female,55,Lucknow,Uttar Pradesh,Clothing,Jacket,2,1368,25,2052.0,355.18,Card,New
+ORD0227,2024-02-25,CUST1099,Male,60,Delhi,Delhi,Furniture,Chair,5,756,20,3024.0,666.49,UPI,Premium
+ORD0228,2024-02-24,CUST1002,Male,34,Lucknow,Uttar Pradesh,Clothing,T-Shirt,4,1173,10,4222.8,1234.99,Cash,New
+ORD0229,2024-12-19,CUST1065,Male,40,Jaipur,Rajasthan,Clothing,Shoes,4,786,15,2672.4,667.87,Cash,Premium
+ORD0230,2024-03-13,CUST1045,Female,39,Hyderabad,Telangana,Electronics,Headphones,1,871,0,871.0,228.98,Card,Regular
+ORD0231,2024-06-12,CUST1009,Female,20,Lucknow,Uttar Pradesh,Furniture,Sofa,1,995,15,845.75,202.0,UPI,Regular
+ORD0232,2024-05-04,CUST1067,Male,53,Hyderabad,Telangana,Electronics,Headphones,1,1347,25,1010.25,258.64,Cash,Premium
+ORD0233,2024-12-02,CUST1056,Female,19,Hyderabad,Telangana,Furniture,Cabinet,4,494,25,1482.0,178.7,UPI,New
+ORD0234,2024-04-15,CUST1036,Male,54,Mumbai,Maharashtra,Clothing,Shoes,4,1232,15,4188.8,339.2,Cash,New
+ORD0235,2024-09-07,CUST1068,Female,56,Hyderabad,Telangana,Clothing,Jacket,2,687,15,1167.9,122.71,Card,New
+ORD0236,2024-12-27,CUST1039,Male,26,Hyderabad,Telangana,Furniture,Chair,3,732,15,1866.6,402.85,Card,Regular
+ORD0237,2024-07-17,CUST1054,Male,54,Jaipur,Rajasthan,Clothing,Jacket,2,259,10,466.2,108.42,Card,Premium
+ORD0238,2024-10-11,CUST1022,Female,36,Mumbai,Maharashtra,Clothing,Shoes,5,1321,25,4953.75,1398.02,Cash,Regular
+ORD0239,2024-03-10,CUST1025,Female,53,Lucknow,Uttar Pradesh,Grocery,Snacks,1,1288,10,1159.2,335.48,UPI,New
+ORD0240,2024-09-07,CUST1022,Male,54,Lucknow,Uttar Pradesh,Furniture,Cabinet,4,1422,15,4834.8,1142.13,Cash,Regular
+ORD0241,2024-10-16,CUST1096,Female,53,Lucknow,Uttar Pradesh,Grocery,Rice,2,582,20,931.2,133.63,UPI,Regular
+ORD0242,2024-08-13,CUST1070,Male,45,Delhi,Delhi,Electronics,Headphones,3,1132,20,2716.8,709.02,Cash,New
+ORD0243,2024-08-12,CUST1016,Male,31,Delhi,Delhi,Clothing,Jacket,4,86,10,309.6,48.51,UPI,New
+ORD0244,2024-01-31,CUST1073,Female,52,Mumbai,Maharashtra,Grocery,Snacks,5,359,5,1705.25,430.86,Card,New
+ORD0245,2024-12-13,CUST1013,Male,44,Jaipur,Rajasthan,Clothing,Jacket,3,1461,10,3944.7,812.62,Cash,Premium
+ORD0246,2024-12-12,CUST1051,Female,27,Mumbai,Maharashtra,Clothing,Jeans,2,531,25,796.5,120.16,UPI,New
+ORD0247,2024-07-25,CUST1066,Female,41,Delhi,Delhi,Grocery,Snacks,4,788,0,3152.0,691.54,Card,Premium
+ORD0248,2024-02-02,CUST1069,Female,31,Bengaluru,Karnataka,Grocery,Rice,4,210,25,630.0,142.45,Card,Regular
+ORD0249,2024-10-16,CUST1063,Female,21,Mumbai,Maharashtra,Furniture,Sofa,3,681,10,1838.7,368.49,Cash,Regular
+ORD0250,2024-04-13,CUST1089,Male,59,Lucknow,Uttar Pradesh,Furniture,Chair,2,274,15,465.8,84.05,Card,Regular
+ORD0251,2024-11-28,CUST1022,Male,43,Hyderabad,Telangana,Grocery,Rice,3,1360,10,3672.0,360.34,UPI,Premium
+ORD0252,2024-09-01,CUST1010,Male,55,Mumbai,Maharashtra,Clothing,Shoes,1,1362,25,1021.5,103.11,Cash,New
+ORD0253,2024-12-21,CUST1017,Female,22,Lucknow,Uttar Pradesh,Furniture,Chair,3,36,0,108.0,32.12,Cash,Premium
+ORD0254,2024-07-14,CUST1100,Male,59,Mumbai,Maharashtra,Electronics,Laptop,3,231,10,623.7,170.78,UPI,Regular
+ORD0255,2024-11-17,CUST1096,Male,44,Mumbai,Maharashtra,Electronics,Laptop,2,1269,15,2157.3,339.26,UPI,New
+ORD0256,2024-07-15,CUST1045,Female,38,Jaipur,Rajasthan,Furniture,Table,1,197,5,187.15,45.95,Cash,Regular
+ORD0257,2024-05-25,CUST1100,Male,60,Jaipur,Rajasthan,Grocery,Rice,5,528,20,2112.0,447.75,Card,Regular
+ORD0258,2024-05-03,CUST1064,Male,51,Delhi,Delhi,Clothing,Shoes,1,625,5,593.75,112.14,Cash,Premium
+ORD0259,2024-03-29,CUST1098,Female,22,Hyderabad,Telangana,Grocery,Milk,5,812,15,3451.0,553.51,Cash,New
+ORD0260,2024-09-16,CUST1037,Female,45,Lucknow,Uttar Pradesh,Electronics,Laptop,2,556,0,1112.0,314.66,UPI,Premium
+ORD0261,2024-03-20,CUST1069,Female,43,Mumbai,Maharashtra,Electronics,Smartphone,1,588,10,529.2,51.54,UPI,New
+ORD0262,2024-01-30,CUST1032,Male,45,Mumbai,Maharashtra,Electronics,Headphones,4,1450,25,4350.0,1260.43,Cash,Premium
+ORD0263,2024-12-25,CUST1002,Male,49,Mumbai,Maharashtra,Electronics,Headphones,2,1384,0,2768.0,229.15,Card,New
+ORD0264,2024-03-01,CUST1099,Male,39,Bengaluru,Karnataka,Grocery,Milk,2,781,25,1171.5,295.04,Card,Premium
+ORD0265,2024-09-18,CUST1047,Male,49,Lucknow,Uttar Pradesh,Electronics,Headphones,5,1478,25,5542.5,537.38,UPI,Regular
+ORD0266,2024-04-26,CUST1095,Male,20,Delhi,Delhi,Grocery,Milk,1,542,20,433.6,98.99,Cash,Regular
+ORD0267,2024-10-10,CUST1092,Female,32,Delhi,Delhi,Electronics,Smartwatch,4,765,5,2907.0,347.01,Card,Regular
+ORD0268,2024-12-10,CUST1007,Male,32,Jaipur,Rajasthan,Furniture,Sofa,1,575,20,460.0,74.53,UPI,Regular
+ORD0269,2024-08-21,CUST1002,Female,30,Jaipur,Rajasthan,Furniture,Chair,3,972,10,2624.4,398.93,Card,New
+ORD0270,2024-10-06,CUST1098,Male,27,Mumbai,Maharashtra,Grocery,Milk,3,970,20,2328.0,683.99,Cash,Premium
+ORD0271,2024-06-20,CUST1001,Female,37,Delhi,Delhi,Electronics,Smartphone,3,1129,25,2540.25,672.42,Cash,Regular
+ORD0272,2024-01-23,CUST1030,Female,41,Delhi,Delhi,Clothing,Shoes,1,1027,5,975.65,230.8,Card,New
+ORD0273,2024-10-30,CUST1073,Male,45,Delhi,Delhi,Electronics,Laptop,2,1055,25,1582.5,412.07,UPI,Regular
+ORD0274,2024-06-16,CUST1041,Female,35,Hyderabad,Telangana,Clothing,Jacket,3,554,15,1412.7,330.8,Cash,Regular
+ORD0275,2024-08-26,CUST1041,Female,25,Lucknow,Uttar Pradesh,Clothing,Jeans,1,1217,5,1156.15,119.37,UPI,Premium
+ORD0276,2024-03-21,CUST1088,Female,56,Delhi,Delhi,Clothing,Shoes,4,651,10,2343.6,627.02,Cash,Regular
+ORD0277,2024-12-12,CUST1039,Female,29,Delhi,Delhi,Grocery,Milk,2,206,10,370.8,61.99,Cash,Premium
+ORD0278,2024-03-03,CUST1002,Male,32,Mumbai,Maharashtra,Furniture,Table,4,213,0,852.0,218.84,Cash,Regular
+ORD0279,2024-01-12,CUST1009,Male,59,Delhi,Delhi,Furniture,Sofa,1,1425,20,1140.0,238.2,Card,Regular
+ORD0280,2024-08-09,CUST1093,Female,49,Jaipur,Rajasthan,Electronics,Headphones,1,270,15,229.5,20.92,Cash,Premium
+ORD0281,2024-03-17,CUST1005,Male,59,Lucknow,Uttar Pradesh,Furniture,Table,2,744,5,1413.6,198.61,Card,Premium
+ORD0282,2024-04-12,CUST1083,Male,58,Lucknow,Uttar Pradesh,Furniture,Cabinet,1,144,10,129.6,21.29,UPI,Regular
+ORD0283,2024-09-14,CUST1042,Female,35,Jaipur,Rajasthan,Furniture,Sofa,5,1002,15,4258.5,663.0,Cash,Regular
+ORD0284,2024-09-28,CUST1046,Male,28,Lucknow,Uttar Pradesh,Grocery,Milk,3,80,0,240.0,61.9,Cash,Regular
+ORD0285,2024-06-30,CUST1023,Male,33,Lucknow,Uttar Pradesh,Clothing,Jacket,1,1112,5,1056.4,218.31,UPI,Premium
+ORD0286,2024-04-06,CUST1064,Female,29,Jaipur,Rajasthan,Grocery,Rice,3,1460,20,3504.0,714.79,Card,Regular
+ORD0287,2024-01-01,CUST1043,Male,26,Lucknow,Uttar Pradesh,Electronics,Laptop,5,496,5,2356.0,198.81,Card,New
+ORD0288,2024-02-26,CUST1068,Female,22,Mumbai,Maharashtra,Clothing,Jacket,1,141,5,133.95,28.0,Card,New
+ORD0289,2024-08-11,CUST1082,Female,59,Mumbai,Maharashtra,Furniture,Chair,3,709,10,1914.3,210.61,Card,Regular
+ORD0290,2024-12-18,CUST1038,Male,29,Hyderabad,Telangana,Grocery,Milk,5,1383,5,6569.25,1072.39,UPI,Regular
+ORD0291,2024-04-23,CUST1082,Male,49,Jaipur,Rajasthan,Furniture,Chair,5,392,10,1764.0,498.56,Cash,Premium
+ORD0292,2024-12-28,CUST1086,Female,46,Delhi,Delhi,Electronics,Smartphone,3,730,5,2080.5,457.63,Cash,Premium
+ORD0293,2024-01-01,CUST1007,Female,46,Delhi,Delhi,Clothing,Jeans,1,1439,10,1295.1,176.74,UPI,Premium
+ORD0294,2024-09-02,CUST1074,Male,28,Delhi,Delhi,Clothing,Shoes,4,1029,10,3704.4,741.34,Card,Regular
+ORD0295,2024-06-24,CUST1022,Female,28,Delhi,Delhi,Electronics,Headphones,3,61,10,164.7,47.66,UPI,Regular
+ORD0296,2024-11-30,CUST1022,Female,28,Lucknow,Uttar Pradesh,Electronics,Headphones,5,1236,15,5253.0,1234.41,Cash,Regular
+ORD0297,2024-10-03,CUST1034,Female,37,Hyderabad,Telangana,Grocery,Milk,4,409,25,1227.0,247.74,Cash,Regular
+ORD0298,2024-01-02,CUST1055,Male,36,Bengaluru,Karnataka,Electronics,Smartwatch,5,1190,15,5057.5,575.49,UPI,New
+ORD0299,2024-02-11,CUST1061,Male,37,Bengaluru,Karnataka,Furniture,Table,1,218,5,207.1,24.35,Card,Premium
+ORD0300,2024-07-08,CUST1024,Female,20,Lucknow,Uttar Pradesh,Furniture,Sofa,5,206,15,875.5,105.65,Card,Premium
